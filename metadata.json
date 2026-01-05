@@ -1,0 +1,7 @@
+{
+  "name": "Catálogo de Produtos Pro",
+  "description": "Um aplicativo completo de gerenciamento de estoque com captura de fotos, catálogo de produtos e configurações de loja.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
